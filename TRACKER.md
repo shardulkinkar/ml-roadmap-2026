@@ -12,7 +12,7 @@
 ### Block 1: Python, Pandas, NumPy & SQL (Days 1–6)
 
 #### Day 1 (Dec 10 — ~3.5 hrs)
-- [ ] Slot 1 (2 hrs): Complete all 7 lessons of **Kaggle Learn: Python**
+- [x] Slot 1 (2 hrs): Complete all 7 lessons of **Kaggle Learn: Python**
 - [ ] Slot 2 (1.5 hrs): Complete Lessons 1–2 of **Kaggle Learn: Pandas** (Creating, Reading, Indexing)
 
 #### Day 2 (Dec 11 — 8 hrs)
